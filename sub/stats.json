@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:47:33.638Z",
+  "updated": "2026-12-09T11:41:59.744Z",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
@@ -12,78 +12,78 @@
     {
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "bytes": 77200,
-      "lines": 295,
-      "kept": 253,
+      "bytes": 74272,
+      "lines": 294,
+      "kept": 246,
       "via": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
       "ok": true,
-      "bytes": 71779,
-      "lines": 358,
-      "kept": 54,
+      "bytes": 74107,
+      "lines": 373,
+      "kept": 129,
       "via": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/main/sub",
       "ok": true,
-      "bytes": 35240,
-      "lines": 131,
-      "kept": 50,
+      "bytes": 33696,
+      "lines": 126,
+      "kept": 48,
       "via": "https://raw.githubusercontent.com/mfuu/FreeProxies/main/sub"
     },
     {
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt",
       "ok": true,
-      "bytes": 84304,
+      "bytes": 80448,
       "lines": 200,
-      "kept": 194,
+      "kept": 196,
       "via": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt",
       "ok": true,
-      "bytes": 42694,
+      "bytes": 42087,
       "lines": 200,
-      "kept": 138,
+      "kept": 133,
       "via": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
       "ok": true,
-      "bytes": 4984,
-      "lines": 10,
+      "bytes": 5056,
+      "lines": 11,
       "kept": 0,
       "via": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub"
     },
     {
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
-      "bytes": 536712,
-      "lines": 1739,
-      "kept": 348,
+      "bytes": 551612,
+      "lines": 1810,
+      "kept": 399,
       "via": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
       "ok": false,
-      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://raw.gitmirror.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ENOTFOUND ; [镜像] https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://gh-proxy.com/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404"
+      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://raw.gitmirror.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ENOTFOUND ; [镜像] https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ETIMEDOUT ; [镜像] https://gh-proxy.com/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404"
     }
   ],
-  "raw": 2994,
-  "junk": 38,
+  "raw": 3075,
+  "junk": 44,
   "badHost": 20,
-  "duplicate": 1837,
+  "duplicate": 1798,
   "hostCap": 2,
-  "dead": 312,
-  "total": 785,
+  "dead": 397,
+  "total": 814,
   "byProtocol": {
-    "vless": 288,
-    "ss": 300,
-    "hysteria2": 17,
-    "trojan": 32,
+    "vless": 299,
+    "ss": 317,
+    "hysteria2": 13,
+    "trojan": 33,
     "vmess": 145,
-    "hy2": 3
+    "hy2": 7
   }
 }
