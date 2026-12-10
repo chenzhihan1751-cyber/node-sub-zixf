@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:41:59.744Z",
+  "updated": "2026-12-10T03:20:26.901Z",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
@@ -12,31 +12,31 @@
     {
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "bytes": 74272,
-      "lines": 294,
-      "kept": 246,
+      "bytes": 84960,
+      "lines": 340,
+      "kept": 296,
       "via": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
       "ok": true,
-      "bytes": 74107,
-      "lines": 373,
-      "kept": 129,
+      "bytes": 69225,
+      "lines": 356,
+      "kept": 84,
       "via": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/main/sub",
       "ok": true,
-      "bytes": 33696,
-      "lines": 126,
-      "kept": 48,
+      "bytes": 29164,
+      "lines": 111,
+      "kept": 41,
       "via": "https://raw.githubusercontent.com/mfuu/FreeProxies/main/sub"
     },
     {
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt",
       "ok": true,
-      "bytes": 80448,
+      "bytes": 84176,
       "lines": 200,
       "kept": 196,
       "via": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt"
@@ -46,44 +46,44 @@
       "ok": true,
       "bytes": 42087,
       "lines": 200,
-      "kept": 133,
+      "kept": 134,
       "via": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
       "ok": true,
-      "bytes": 5056,
-      "lines": 11,
+      "bytes": 6264,
+      "lines": 15,
       "kept": 0,
       "via": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub"
     },
     {
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
-      "bytes": 551612,
-      "lines": 1810,
-      "kept": 399,
+      "bytes": 493616,
+      "lines": 1689,
+      "kept": 407,
       "via": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
       "ok": false,
-      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://raw.gitmirror.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ENOTFOUND ; [镜像] https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ETIMEDOUT ; [镜像] https://gh-proxy.com/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404"
+      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://raw.gitmirror.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ENOTFOUND ; [镜像] https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://gh-proxy.com/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404"
     }
   ],
-  "raw": 3075,
-  "junk": 44,
+  "raw": 2972,
+  "junk": 43,
   "badHost": 20,
-  "duplicate": 1798,
-  "hostCap": 2,
-  "dead": 397,
-  "total": 814,
+  "duplicate": 1687,
+  "hostCap": 4,
+  "dead": 396,
+  "total": 822,
   "byProtocol": {
-    "vless": 299,
-    "ss": 317,
-    "hysteria2": 13,
-    "trojan": 33,
+    "vless": 284,
+    "ss": 342,
+    "hysteria2": 19,
+    "trojan": 23,
     "vmess": 145,
-    "hy2": 7
+    "hy2": 9
   }
 }
