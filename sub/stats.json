@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:10:26.100Z",
+  "updated": "2026-12-16T08:42:26.186Z",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
@@ -12,39 +12,39 @@
     {
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
       "ok": true,
-      "bytes": 73636,
-      "lines": 305,
-      "kept": 267,
+      "bytes": 89576,
+      "lines": 355,
+      "kept": 300,
       "via": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
       "ok": true,
-      "bytes": 66176,
-      "lines": 349,
-      "kept": 31,
+      "bytes": 83571,
+      "lines": 423,
+      "kept": 123,
       "via": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/mfuu/FreeProxies/main/sub",
       "ok": true,
-      "bytes": 36300,
-      "lines": 136,
-      "kept": 53,
+      "bytes": 36796,
+      "lines": 138,
+      "kept": 51,
       "via": "https://raw.githubusercontent.com/mfuu/FreeProxies/main/sub"
     },
     {
       "url": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt",
       "ok": true,
-      "bytes": 85164,
+      "bytes": 82100,
       "lines": 200,
-      "kept": 196,
+      "kept": 187,
       "via": "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt",
       "ok": true,
-      "bytes": 43314,
+      "bytes": 41682,
       "lines": 200,
       "kept": 123,
       "via": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt"
@@ -52,39 +52,38 @@
     {
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
       "ok": true,
-      "bytes": 8880,
-      "lines": 22,
-      "kept": 7,
+      "bytes": 6240,
+      "lines": 15,
+      "kept": 0,
       "via": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub"
     },
     {
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt",
       "ok": true,
-      "bytes": 495048,
-      "lines": 1696,
-      "kept": 481,
+      "bytes": 556944,
+      "lines": 1826,
+      "kept": 492,
       "via": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt"
     },
     {
       "url": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
       "ok": false,
-      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://raw.gitmirror.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ENOTFOUND ; [镜像] https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://gh-proxy.com/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404"
+      "error": "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://raw.gitmirror.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → ENOTFOUND ; [镜像] https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → HTTP 404 ; [镜像] https://ghproxy.net/https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt → The operation was aborted due to timeout"
     }
   ],
-  "raw": 2969,
-  "junk": 40,
+  "raw": 3218,
+  "junk": 42,
   "badHost": 20,
-  "duplicate": 1684,
-  "hostCap": 7,
-  "dead": 373,
-  "total": 845,
+  "duplicate": 1811,
+  "hostCap": 9,
+  "dead": 368,
+  "total": 968,
   "byProtocol": {
-    "vless": 304,
-    "ss": 311,
-    "hysteria2": 10,
-    "trojan": 34,
-    "ssr": 1,
-    "vmess": 181,
-    "hy2": 4
+    "vless": 281,
+    "ss": 372,
+    "hysteria2": 9,
+    "trojan": 32,
+    "vmess": 268,
+    "hy2": 6
   }
 }
